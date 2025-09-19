@@ -27,13 +27,16 @@ function App() {
     };
     setAlerts(prev => [...prev, event]);
     try {
-      await fetch('http://localhost:5000/api/events', {
+      const response = await fetch('http://localhost:5000/api/events', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(event),
       });
+      if (!response.ok) {
+        console.warn('Failed to log event to backend:', response.status);
+      }
     } catch (err) {
-      console.error('Failed to log event:', err);
+      console.warn('Backend not available, event logged locally only:', err.message);
     }
   }, []);
 
