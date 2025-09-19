@@ -1,0 +1,134 @@
+.App {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  color: #fff;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.5em;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.video-container {
+  margin: 20px 0;
+  text-align: center;
+}
+
+video {
+  width: 100%;
+  max-width: 640px;
+  border: 3px solid #fff;
+  border-radius: 10px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.controls {
+  margin: 30px 0;
+  text-align: center;
+}
+
+button {
+  padding: 15px 30px;
+  margin: 0 15px;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button:first-child {
+  background: #4CAF50;
+  color: white;
+}
+
+button:last-child {
+  background: #f44336;
+  color: white;
+}
+
+.alerts {
+  max-width: 640px;
+  margin: 30px auto;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.5em;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 10px;
+  margin: 5px 0;
+  border-left: 4px solid #ff5722;
+  border-radius: 5px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .App {
+    padding: 10px;
+  }
+  
+  h1 {
+    font-size: 2em;
+  }
+  
+  video {
+    max-width: 100%;
+  }
+  
+  button {
+    padding: 12px 24px;
+    margin: 0 10px;
+    font-size: 16px;
+  }
+  
+  .alerts {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.5em;
+  }
+  
+  button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+  }
+  
+  .controls {
+    margin: 20px 0;
+  }
+}
